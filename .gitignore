@@ -1,0 +1,15 @@
+# Large binary model files (too large for GitHub without LFS)
+*.h5
+*.caffemodel
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Screenshots folder (user-generated)
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
